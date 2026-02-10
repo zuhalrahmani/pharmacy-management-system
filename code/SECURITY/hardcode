@@ -1,0 +1,14 @@
+# Hardcoded username and password
+correct_user = "user1"
+correct_password = "pass123"
+
+# User input
+user = input("Username: ")
+pwd = input("Password: ")
+
+# Validation
+if user == correct_user and pwd == correct_password:
+    print("✅ Access granted")
+else:
+    print("❌ Access denied")
+
